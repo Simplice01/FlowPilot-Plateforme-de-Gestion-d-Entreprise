@@ -1,8 +1,9 @@
 import { Routes, Route } from "react-router-dom";
 import PrivateRoutes from "./auth/PrivateRoutes";
 
-import Login from "./pages/Login";
 
+import Login from "./pages/Login";
+import HomePage from "./pages/HomePage";
 // Prospects
 import ProspectsList from "./pages/ProspectsList";
 import ProspectCreate from "./pages/ProspectCreate";
@@ -53,6 +54,7 @@ function App() {
     <Routes>
       {/* Public */}
       <Route path="/login" element={<Login />} />
+      <Route path="/" element={<HomePage />} />
 
       {/* Protected */}
       <Route element={<PrivateRoutes />}>
